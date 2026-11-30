@@ -1,0 +1,9 @@
+/target/
+/build/
+__pycache__/
+*.pyc
+*.nro
+*.zip
+*.arc
+*.tex
+*.pak*
