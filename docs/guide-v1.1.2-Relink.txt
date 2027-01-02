@@ -1,0 +1,10 @@
+曙光原生斩味条 v1.1.2-Relink · rise-sharpness
+功能
+使用曙光风格斩味条、剑框和光效。请停用其他斩味条。
+安装
+适用 MHGU 1.4.0、Relink 原生 ABI 17，需支持对应模块服务，安卓需支持按平台选库。退出游戏，备份存档与配置，停用同功能旧版。将 runtime_mods 合并至当前 Relink 数据目录，保留自定义配置。启用 rise-sharpness 后重启。卸载时停用并移出 runtime_mods/rise-sharpness，按需恢复备份。通用包未在双端实测。
+
+Features
+Sunbreak-style sharpness bar, frame and effects. Disable competing sharpness displays.
+Installation
+Requires MHGU 1.4.0 and Relink native ABI 17 with the relevant module services. Android requires platform-specific library selection. Exit, back up saves and settings and disable earlier versions. Merge runtime_mods into the active Relink data directory, preserving custom settings. Enable rise-sharpness and restart. To remove, disable it and move runtime_mods/rise-sharpness out. Restore backups as needed. This universal package has not been playtested on both platforms.
